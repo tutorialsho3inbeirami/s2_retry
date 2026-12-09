@@ -16,7 +16,7 @@ jobs:
                 cd s2_retry
 
             - name: install python and dependencies
-              run: pip install python3 
+              run: sudo apt-get update && sudo apt-get install python3 
 
             - name: install requirments
               run: pip install -r req.txt
