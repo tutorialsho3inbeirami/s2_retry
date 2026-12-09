@@ -19,7 +19,7 @@ jobs:
               run: sudo apt-get update && sudo apt-get install python3 
 
             - name: install requirments
-              run: pip install -r req.txt
+              run: pip install -r s2_retry/req.txt
 
             - name: test 
               run: pytest test.py
