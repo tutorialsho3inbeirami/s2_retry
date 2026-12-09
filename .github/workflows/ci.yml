@@ -13,13 +13,13 @@ jobs:
             - name: check out code
               run: |
                 git clone https://github.com/tutorialsho3inbeirami/s2_retry.git
-                cd s2_retry
+                mv s2_retry/{.,}* .
 
             - name: install python and dependencies
               run: sudo apt-get update && sudo apt-get install python3 
 
             - name: install requirments
-              run: pip install -r s2_retry/req.txt
+              run: pip install -r req.txt
 
             - name: test 
               run: pytest test.py
