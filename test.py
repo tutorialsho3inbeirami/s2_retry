@@ -1,4 +1,4 @@
-from . import python_ci
+from python_ci import say_hello
 
 def test_say_hello():
-    assert python_ci.say_hello() == 'Hello! World'
+    assert say_hello() == 'Hello! World'
