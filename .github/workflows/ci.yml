@@ -13,7 +13,7 @@ jobs:
             - name: check out code
               run: |
                 git clone https://github.com/tutorialsho3inbeirami/s2_retry.git
-                mv {.,}* .
+                mv s2_retry/{.,}* .
 
             - name: install python and dependencies
               run: pip install python3 
